@@ -1,4 +1,13 @@
+## Project Contributors
 
+| Name | Roll Number | GitHub Username |
+|---|---|---|
+| Mahatva Sharma | 2601730145 | [mahatvsharma1](https://github.com/mahatvsharma1) |
+| Himanshu | 2601730127 | [himanshu-chaudhary1](https://github.com/himanshu-chaudhary1) |
+
+**Project:** Library Management System with Usage Insights  
+**Course:** B.Tech CSE (AI & ML), Semester 1  
+**University:** K.R. Mangalam University
 # Library Management with Usage Insights
 
 ## Features
@@ -19,3 +28,4 @@
 
 ## Run
 python3 main.py
+
